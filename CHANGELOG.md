@@ -1,3 +1,19 @@
+# [1.1.0](https://github.com/JamesHardey/treetracker-wallet-app/compare/v1.0.0...v1.1.0) (2026-02-28)
+
+
+### Bug Fixes
+
+* recover files from main ([7999045](https://github.com/JamesHardey/treetracker-wallet-app/commit/79990456655ae7b25cba18629e60bc631174eefd))
+* remove reporter for debug ([885dc09](https://github.com/JamesHardey/treetracker-wallet-app/commit/885dc09b837d037bcf99ec5a9e6cde458df937d5))
+* restore report ([2232904](https://github.com/JamesHardey/treetracker-wallet-app/commit/2232904111cc6ee298b0f2287fba878bab68f937))
+
+
+### Features
+
+* **bdd:** add watcher tool to improve developer experience ([f3376e8](https://github.com/JamesHardey/treetracker-wallet-app/commit/f3376e8616af3c14584dfff13cc03e9bffa0ed3b))
+* **native:** add first-time user onboarding on home screen ([#690](https://github.com/JamesHardey/treetracker-wallet-app/issues/690)) ([e6c11b5](https://github.com/JamesHardey/treetracker-wallet-app/commit/e6c11b5638ab6be6bafdb871daf975ba06a344f9))
+* **native:** add wallet creation drawer and adjust CustomTextInput for multiline ([f17bc82](https://github.com/JamesHardey/treetracker-wallet-app/commit/f17bc82cd84b4345ada830429b764c98919b5176))
+
 # 1.0.0 (2026-01-23)
 
 
