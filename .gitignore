@@ -26,11 +26,12 @@ web-build/
 
 #env
 .env
-
+.dev.env
 #asdf
 .tool-versions
 
 
 # Yarn 4+ internal files
 .yarn/install-state.gz
+.yarn/.cache
 .swp
