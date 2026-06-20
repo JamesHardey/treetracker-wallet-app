@@ -1,3 +1,41 @@
+# [1.2.0](https://github.com/JamesHardey/treetracker-wallet-app/compare/v1.1.0...v1.2.0) (2026-06-20)
+
+
+### Bug Fixes
+
+* add scenario text on bdd ([7989341](https://github.com/JamesHardey/treetracker-wallet-app/commit/7989341e7e27318dc92e1b741b67d1d150e5e000))
+* **bdd:** add missing login and register report videos ([5f18388](https://github.com/JamesHardey/treetracker-wallet-app/commit/5f18388f661c11df636253734ae7e249e953f9c9))
+* **bdd:** cache chromedriver to avoid repeated downloads ([92be832](https://github.com/JamesHardey/treetracker-wallet-app/commit/92be832281c7e1d75501a147941a7c114e911892))
+* **bdd:** enable headless mode android ([ec6cfa4](https://github.com/JamesHardey/treetracker-wallet-app/commit/ec6cfa4997a00e1b02d686662cce82aed527d491))
+* **bdd:** run chrome headless ([8d014d4](https://github.com/JamesHardey/treetracker-wallet-app/commit/8d014d4f505c014dde90b02a8631d83ce6e3ad42))
+* **bdd:** update register and wallet selectors ([ab0575d](https://github.com/JamesHardey/treetracker-wallet-app/commit/ab0575dde2e7646d6a6c09bfe861c8b4a3af7743))
+* **bdd:** update wdio mobile imports for NodeNext resolution ([3de0519](https://github.com/JamesHardey/treetracker-wallet-app/commit/3de051979cf8cb866e46d3f095b561b5484f1b48))
+* **ci:** fix env variable names in PR CI workflows [skip ci] ([77a450d](https://github.com/JamesHardey/treetracker-wallet-app/commit/77a450dd8c45e4c85e8c7e8350b706edbeb2024c))
+* disable non-functional button ([402d6cd](https://github.com/JamesHardey/treetracker-wallet-app/commit/402d6cda4174f96b6ef2b940c19df4499d258281))
+* home page fixing fake info ([a8006a5](https://github.com/JamesHardey/treetracker-wallet-app/commit/a8006a59eaa300b2b873e3ab06f895ec10cb026c))
+* **native:** implement home tour status check and persistence ([6d09344](https://github.com/JamesHardey/treetracker-wallet-app/commit/6d09344f7cf70046be662816e0977c98bc3a1746))
+* notifcation for first wallet ([93a5c65](https://github.com/JamesHardey/treetracker-wallet-app/commit/93a5c6554b0dd0f4e6568ef11a66dd89529b0ab6))
+* send wallet API key, dedupe jotai, fix flaky BDD timeouts ([ede7a6e](https://github.com/JamesHardey/treetracker-wallet-app/commit/ede7a6e049888dab3342fe170bebdcd07d50ad02))
+* trigger ci/cd ([278ac30](https://github.com/JamesHardey/treetracker-wallet-app/commit/278ac30992a7f4104e19de931e24fc4476e231ed))
+* type ([de5ade2](https://github.com/JamesHardey/treetracker-wallet-app/commit/de5ade2f86b4dbd71b716ee61c1a0cbcdcb970c1))
+* update yarn lock ([add0589](https://github.com/JamesHardey/treetracker-wallet-app/commit/add0589de3d0b4587252a7fb24359c5bc242525c))
+* upload test report ([b09d035](https://github.com/JamesHardey/treetracker-wallet-app/commit/b09d0354491e9247ad0864a36b720e621acd79ae))
+* **user:** improve login and register error handling ([fa8c7f6](https://github.com/JamesHardey/treetracker-wallet-app/commit/fa8c7f6943baf5ad5f72b75e57bae4cd62bd3342))
+* **web:** remove invalid cypress type import ([68333ab](https://github.com/JamesHardey/treetracker-wallet-app/commit/68333ab8c0ac7d1bd8e5e026628627e45e187713))
+* **web:** stabilize wallet Cypress tests and align wallet create flow ([c9be568](https://github.com/JamesHardey/treetracker-wallet-app/commit/c9be5683643504ee58e228d4bb91179ba93b3857))
+
+
+### Features
+
+* **bdd:** add platform-specific report directories (web/android/ios) ([57c9b27](https://github.com/JamesHardey/treetracker-wallet-app/commit/57c9b274af17b15954101d2ec7ab217cb41f0c13))
+* change keycloak login page ([2073a05](https://github.com/JamesHardey/treetracker-wallet-app/commit/2073a05a6e9eefadaf8e048f4662eec51c1ce9da))
+* gift token in new wallet ([d2bd501](https://github.com/JamesHardey/treetracker-wallet-app/commit/d2bd5019cfc8d6d907fa0a540d35ec2b666897f6))
+* **native:** add back nav to HeaderSearch and update TransferRecipientScreen ([685ae3a](https://github.com/JamesHardey/treetracker-wallet-app/commit/685ae3a2105823e3a7770e773311304c6bb7a18d))
+* **native:** add QR code scanning functionality with camera and gallery support ([b8932cb](https://github.com/JamesHardey/treetracker-wallet-app/commit/b8932cbbaee1e65ab17f9547c784bf2f5e118cad))
+* **native:** add wallet screen header ([864280a](https://github.com/JamesHardey/treetracker-wallet-app/commit/864280ab6d50a4c096ffccdeddee42acaaff20cb))
+* **native:** implement search request flow ([e774c7e](https://github.com/JamesHardey/treetracker-wallet-app/commit/e774c7e637189d5de625da7e805dd6d08ee6cd46))
+* token detail and map jump ([4819e87](https://github.com/JamesHardey/treetracker-wallet-app/commit/4819e87ffd865fc8ca5d36aabca28abfbbc01823))
+
 # [1.1.0](https://github.com/JamesHardey/treetracker-wallet-app/compare/v1.0.0...v1.1.0) (2026-02-28)
 
 
