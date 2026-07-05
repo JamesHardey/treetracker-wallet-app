@@ -1,3 +1,13 @@
+## [1.2.1](https://github.com/JamesHardey/treetracker-wallet-app/compare/v1.2.0...v1.2.1) (2026-07-05)
+
+
+### Bug Fixes
+
+* **bdd:** align Wrong-login scenario with Keycloak hosted login ([6b2cde6](https://github.com/JamesHardey/treetracker-wallet-app/commit/6b2cde64346eb2f9a6d15c7261420aae2023938a))
+* inject Keycloak OIDC config into BDD e2e workflow ([b05cfb0](https://github.com/JamesHardey/treetracker-wallet-app/commit/b05cfb0aee69147d4a364a32f06d322c8891d829))
+* inject Keycloak OIDC config into dev web build ([51a0a62](https://github.com/JamesHardey/treetracker-wallet-app/commit/51a0a62f271b9b730da73f41c6b794623e51395d))
+* inject wallet API, map and base URLs into dev web build ([c626941](https://github.com/JamesHardey/treetracker-wallet-app/commit/c6269410c9dd3a46fc3395d7f7796b1df966bce1))
+
 # [1.2.0](https://github.com/JamesHardey/treetracker-wallet-app/compare/v1.1.0...v1.2.0) (2026-06-20)
 
 
